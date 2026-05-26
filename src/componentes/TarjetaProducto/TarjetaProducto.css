@@ -1,0 +1,107 @@
+.tarjeta {
+  background: var(--colorBlanco);
+  border-radius: 12px;
+  border: 0.5px solid var(--colorBorde);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s;
+  animation: aparecer 0.3s ease both;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.tarjeta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(17, 17, 16, 0.09);
+  border-color: transparent;
+}
+
+.tarjetaFoto {
+  height: 130px;
+  background: #F0EDE8;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.tarjetaImagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.tarjeta:hover .tarjetaImagen {
+  transform: scale(1.04);
+}
+
+.tarjetaCuerpo {
+  padding: 10px 12px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tarjetaCategoria {
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--colorTextoSuave);
+}
+
+.tarjetaNombre {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--colorNegro);
+  line-height: 1.3;
+  font-family: var(--fuenteCuerpo);
+}
+
+.tarjetaDescripcion {
+  font-size: 10px;
+  color: var(--colorTextoSuave);
+  line-height: 1.4;
+}
+
+.tarjetaPie {
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 0.5px solid var(--colorBordeSuave);
+  background: var(--colorGris);
+  flex-shrink: 0;
+}
+
+.tarjetaPrecio {
+  font-family: var(--fuenteMono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--colorNegro);
+}
+
+.tarjetaBoton {
+  background: var(--colorNegro);
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--fuenteCuerpo);
+  letter-spacing: 0.3px;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.tarjetaBoton:hover,
+.tarjetaBotonAgregado {
+  background: var(--colorNaranja);
+}

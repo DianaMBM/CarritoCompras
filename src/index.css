@@ -1,0 +1,37 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --colorFondo:      #F4F3F0;
+  --colorBlanco:     #FFFFFF;
+  --colorNegro:      #111110;
+  --colorNaranja:     #E8500A;
+  --colorGris:       #F7F6F2;
+  --colorBorde:      #E0DFD9;
+  --colorBordeSuave: #F0EEE8;
+  --colorTexto:      #111110;
+  --colorTextoGris:  #7A7A76;
+  --colorTextoSuave: #B0ADA6;
+  --fuenteTitulo:    'Syne', sans-serif;
+  --fuenteCuerpo:    'DM Sans', sans-serif;
+  --fuenteMono:      'DM Mono', monospace;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--fuenteCuerpo);
+  background: var(--colorFondo);
+  color: var(--colorTexto);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--colorBorde); border-radius: 2px; }

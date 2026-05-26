@@ -1,0 +1,29 @@
+.filtroCategorias {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.filtroBoton {
+  padding: 4px 11px;
+  border-radius: 50px;
+  border: 1px solid var(--colorBorde);
+  background: var(--colorBlanco);
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--colorTextoGris);
+  transition: all 0.15s;
+  font-family: var(--fuenteCuerpo);
+}
+
+.filtroBoton:hover {
+  border-color: var(--colorNegro);
+  color: var(--colorNegro);
+}
+
+.filtroBotonActivo {
+  background: var(--colorNegro);
+  border-color: var(--colorNegro);
+  color: #fff;
+}

@@ -1,0 +1,69 @@
+.resumenCarrito {
+  padding: 10px 16px 14px;
+  border-top: 0.5px solid var(--colorBorde);
+}
+
+.resumenCarritoFila {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--colorTextoGris);
+  padding: 2px 0;
+}
+
+.resumenCarritoTotal {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--fuenteTitulo);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--colorNegro);
+  border-top: 0.5px dashed var(--colorBorde);
+  margin-top: 5px;
+  padding-top: 7px;
+}
+
+.resumenCarritoTotal span:last-child {
+  color: var(--colorNaranja);
+  font-size: 16px;
+}
+
+.resumenCarritoBtnPagar {
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px;
+  background: var(--colorNegro);
+  color: #fff;
+  border: none;
+  border-radius: 11px;
+  font-family: var(--fuenteTitulo);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.resumenCarritoBtnPagar:hover {
+  background: var(--colorNaranja);
+}
+
+.resumenCarritoBtnVaciar {
+  width: 100%;
+  margin-top: 6px;
+  padding: 7px;
+  background: transparent;
+  color: var(--colorTextoGris);
+  border: 0.5px solid var(--colorBorde);
+  border-radius: 11px;
+  font-family: var(--fuenteCuerpo);
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.resumenCarritoBtnVaciar:hover {
+  border-color: var(--colorNaranja);
+  color: var(--colorNaranja);
+}

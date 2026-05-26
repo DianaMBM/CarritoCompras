@@ -1,0 +1,104 @@
+.elementoCarrito {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  padding: 9px 0;
+  border-bottom: 0.5px solid var(--colorBordeSuave);
+  animation: entrar 0.25s ease;
+}
+
+@keyframes entrar {
+  from { opacity: 0; transform: translateX(10px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.elementoCarritoInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.elementoCarritoNombre {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--colorNegro);
+  line-height: 1.25;
+  margin-bottom: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.elementoCarritoCategoria {
+  font-size: 8px;
+  color: var(--colorTextoSuave);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.elementoCarritoControles {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.elementoCarritoBtnCantidad {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  border: 0.5px solid var(--colorBorde);
+  background: var(--colorBlanco);
+  color: var(--colorNegro);
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  font-family: var(--fuenteCuerpo);
+}
+
+.elementoCarritoBtnCantidad:hover {
+  background: var(--colorNegro);
+  color: #fff;
+  border-color: var(--colorNegro);
+}
+
+.elementoCarritoCantidad {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--colorNegro);
+  min-width: 18px;
+  text-align: center;
+}
+
+.elementoCarritoDerecha {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.elementoCarritoSubtotal {
+  font-family: var(--fuenteMono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--colorNaranja);
+}
+
+.elementoCarritoBtnQuitar {
+  background: none;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  opacity: 0.3;
+  transition: opacity 0.15s;
+  padding: 0;
+  color: var(--colorNegro);
+  font-family: var(--fuenteCuerpo);
+}
+
+.elementoCarritoBtnQuitar:hover {
+  opacity: 1;
+}
